@@ -16,6 +16,6 @@
    본 앱은 광고를 포함하지 않습니다.
 
 5. 문의
-   sb2chun@gmail.com
+   onemore.a2ps@gmail.com
 
 최종 수정일: 2026년 4월
